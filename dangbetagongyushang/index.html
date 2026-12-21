@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>beta攻alpha受_双A同人向设定_ABO角色关系解析</title>
+<meta name="description" content="beta攻alpha受主题站点，梳理ABO设定中beta攻与alpha受的角色关系、情感张力、经典桥段与创作要点，提供阅读指南。" />
+<meta name="keywords" content="beta攻alpha受,ABO设定,双A同人,alpha受,beta攻">
+<meta name="author" content="玄临界同人站">
+<link rel="canonical" href="https://example.com/beta-alpha">
+<meta property="og:title" content="beta攻alpha受_双A同人向设定_ABO角色关系解析">
+<meta property="og:description" content="beta攻alpha受主题站点，梳理ABO设定中beta攻与alpha受的角色关系、情感张力、经典桥段与创作要点。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "玄临界 · beta攻alpha受",
+  "url": "https://example.com/beta-alpha",
+  "description": "beta攻alpha受主题创作与阅读站点，解析ABO设定中beta与alpha的关系张力。",
+  "publisher": {"@type": "Organization", "name": "玄临界同人事业部"},
+  "datePublished": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --ink:#1b2434;
+  --ink-2:#3a4760;
+  --brand:#2f5d8c;
+  --brand-2:#4d81b4;
+  --accent:#c2603f;
+  --accent-2:#e08a63;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --line:#dde5ef;
+  --muted:#6b7a90;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(27,36,52,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:1.85rem;height:1.85rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;flex:0 0 auto;
+}
+.logo small{display:block;font-weight:400;font-size:.68rem;color:var(--muted);letter-spacing:.12em}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.42rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.main-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.42rem .72rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:#eaf1f9;color:var(--brand)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#eef3f9;border:1px solid var(--line);border-radius:10px;padding:.25rem .5rem}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.88rem;padding:.25rem .2rem;width:9.5rem;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:transparent;color:var(--brand);cursor:pointer;font-size:.85rem;padding:.2rem .35rem}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1d2c43 0%,#2f5d8c 55%,#3f7ea8 100%);
+  color:#eaf2fb;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,99,.42),transparent 55%),
+             radial-gradient(circle at 8% 92%,rgba(255,255,255,.14),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.35;margin:.4rem 0 .9rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p{color:#cfdcec;margin:0 0 1.4rem;font-size:1rem;max-width:34em}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.16em;color:#a8c4de;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.28rem .85rem;margin:0}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.7rem 1.25rem;
+  font-size:.94rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a94f31;color:#fff;box-shadow:0 8px 20px rgba(194,96,63,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf2fb;border-color:rgba(255,255,255,.38)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.84rem;color:#b7cbdd}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;font-weight:700;line-height:1.4}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);
+  padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:11px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.8rem;color:#c3d6e7;margin-top:.6rem;text-align:center}
+.hero-card figcaption b{color:#fff}
+
+/* sections */
+section{padding:3.2rem 0;scroll-margin-top:76px}
+.sec-head{margin-bottom:1.8rem;max-width:52em}
+.sec-head .kicker{font-size:.76rem;letter-spacing:.2em;color:var(--accent);font-weight:700}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.35rem 0 .55rem;line-height:1.45}
+.sec-head p{color:var(--muted);margin:0;font-size:.96rem}
+.alt{background:#fff}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(27,36,52,.12);border-color:#c6d6e7}
+.card h3{font-size:1.08rem;margin:.2rem 0 .5rem;line-height:1.5}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .num{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;font-weight:700;
+  color:var(--brand);background:#eaf1f9;border-radius:8px;padding:.1rem .5rem;display:inline-block;margin-bottom:.6rem;
+}
+.tag{display:inline-block;font-size:.74rem;padding:.16rem .6rem;border-radius:999px;background:#f1f0ea;color:var(--accent);margin:.2rem .3rem .2rem 0}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .95rem;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.notice{font-size:.86rem;color:var(--muted);margin:0 0 1rem;min-height:1.4em}
+
+/* work cards */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(27,36,52,.13)}
+.work-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce6f1}
+.work-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .work-img img{transform:scale(1.06)}
+.work-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,36,52,.82);color:#fff;
+  font-size:.72rem;padding:.18rem .55rem;border-radius:7px;backdrop-filter:blur(4px);
+}
+.work-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1rem;margin:0;line-height:1.5}
+.work-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.work-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--muted);margin-top:auto}
+.work-actions{display:flex;gap:.5rem;align-items:center;padding-top:.4rem;border-top:1px dashed var(--line);margin-top:.3rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;
+  font-size:.82rem;padding:.32rem .68rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f5f9fd}
+.act.liked{background:#fdeee8;border-color:var(--accent-2);color:var(--accent)}
+.act.saved{background:#eaf1f9;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.act:active{transform:scale(.96)}
+.copy-msg{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 10px 28px rgba(27,36,52,.3);
+}
+.copy-msg.show{opacity:1;transform:translate(-50%,0)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),#e6edf6)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:.18rem;top:.55rem;width:.9rem;height:.9rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{font-size:1rem;margin:0 0 .3rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;font:inherit;font-size:.96rem;font-weight:600;
+  color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6f9fc}
+.faq-q .ico{flex:0 0 auto;color:var(--brand);transition:transform .25s;font-weight:700}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem}
+
+/* quote / banner */
+.banner{
+  background:linear-gradient(120deg,#22314a,#2f5d8c);color:#e8f0f9;border-radius:var(--radius);
+  padding:2.2rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.banner h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2.2vw,1.6rem);color:#fff}
+.banner p{margin:0;color:#c3d6e7;font-size:.94rem}
+.banner .btn-primary{white-space:nowrap}
+
+/* footer */
+.site-foot{background:#16202f;color:#a9bbcf;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-foot h3{color:#fff;font-size:.96rem;margin:0 0 .7rem}
+.site-foot ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-foot li{margin-bottom:.42rem}
+.site-foot a{color:#a9bbcf}
+.site-foot a:hover{color:var(--accent-2)}
+.site-foot p{font-size:.88rem;margin:.4rem 0 0}
+.foot-bottom{border-top:1px solid #2a3648;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#7f92a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;box-shadow:0 8px 22px rgba(47,93,140,.4);
+  opacity:0;transform:translateY(1rem);pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#toTop.show{opacity:1;transform:translateY(0);pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+.prose p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+.prose strong{color:var(--ink)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0}
+  .grid-3,.works{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    order:3;width:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:26rem}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  .main-nav a{padding:.65rem .8rem;border-radius:8px}
+  .tools{order:2}
+  .search-box input{width:6.5rem}
+  .grid-3,.grid-2,.works{grid-template-columns:1fr}
+  .banner{grid-template-columns:1fr;padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:420px){
+  .logo small{display:none}
+  .search-box input{width:5.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site-head">
+  <div class="wrap head-bar">
+    <a class="logo" href="#top" aria-label="玄临界 首页">
+      <span class="logo-mark" aria-hidden="true">β</span>
+      <span>玄临界<small>BETA攻 · ALPHA受</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" data-nav>设定解读</a></li>
+        <li><a href="#power" data-nav>关系张力</a></li>
+        <li><a href="#works" data-nav>作品书架</a></li>
+        <li><a href="#timeline" data-nav>脉络记录</a></li>
+        <li><a href="#craft" data-nav>创作要点</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+      </ul>
+    </nav>
+
+    <div class="tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内筛选">
+        <label for="q" class="skip">搜索</label>
+        <input id="q" type="search" placeholder="筛选作品/关键词" autocomplete="off">
+        <button type="submit" aria-label="执行筛选">筛选</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<a id="top"></a>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow">ABO 关系观察 · 2026 冬季版</p>
+      <h1 id="heroTitle">当 <em>beta攻</em> 遇上 <em>alpha受</em>：反常识的引力从哪里来</h1>
+      <p>在熟悉的分化设定里，信息素与等级常常预先写好剧本。而 beta攻alpha受 恰恰把那套剧本翻过来：没有强势信息素的 beta 站在上位，带着本能与骄傲的 alpha 站在下位，双方都必须在沉默里重新学习「谁说了算」。玄临界整理这一主题下的设定逻辑、角色弧线与代表性文本，供读者与创作者对照参考。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#works">进入作品书架</a>
+        <a class="btn btn-ghost" href="#intro">先看设定解读</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>4,182</b>在架同人条目</div>
+        <div><b>216</b>收录原创长篇</div>
+        <div><b>37</b>长尾桥段分类</div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色与雪山，呼应beta攻alpha受设定中冷静克制的气质" loading="eager" width="900" height="675">
+      <figcaption><b>beta攻alpha受</b> ｜冷静与炽烈的对位</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="intro" class="alt" aria-labelledby="introTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">SETTING</span>
+      <h2 id="introTitle">beta攻alpha受 到底在写什么</h2>
+      <p>先厘清概念，再谈魅力。这一主题并不是简单地把攻受标签交换，它关照的是「等级不等于权力」这件事。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>beta 的「无味」是一种清醒</h3>
+        <p>beta 在信息素光谱里几乎透明，正因为如此，他们不被本能牵引，也极少被误读。beta攻alpha受 的叙事常把这份透明写成优势：beta 能看见 alpha 藏起来的那部分，包括疲惫、失序与并不体面的脆弱。</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>alpha 的「强」需要被承认又被拆解</h3>
+        <p>alpha 长期被推上主导位，习惯用控制感换取安全感。当故事进入 beta攻alpha受 的关系，alpha受 要先经历一次失控——不是被信息素压制，而是被一个「闻不到」的 beta 稳稳接住。</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>关系的核心是同意与节奏</h3>
+        <p>没有标记带来的强制感，也没有发情期推着人走的节奏，beta攻alpha受 把推进权交回角色自己手里。每一次靠近都需要明说、需要试探、需要确认，这恰恰让亲密显得更稀缺。</p>
+      </article>
+    </div>
+    <div class="prose" style="margin-top:1.8rem;max-width:58em">
+      <p>如果只把 <strong>beta攻alpha受</strong> 当作猎奇标签，很容易写成「等级倒置」的爽感消费；但真正耐读的文本，几乎都把重心放在<b>落差造成的沟通成本</b>上。alpha 会下意识替对方做决定，beta 则需要反复表达立场；alpha 期待信息素层面的臣服，beta 给出的却是更慢、更可撤销的承诺。这种错位带来的摩擦，正是该主题最稳定的戏剧动力。</p>
+      <p>另一个常被忽略的维度是身体经验。alpha 的腺体和嗅觉构成一套私人节奏，而 beta 的身体并不参与这套节律。许多作者会安排「闻不到也要理解」的桥段：beta 用体温、呼吸、脉搏去替代嗅闻判断，学会在 alpha 的沉默中读出信号。这类细节往往比激烈的对抗更令人信服，也让 beta攻alpha受 的关系具备可延展的日常质感。</p>
+    </div>
+  </div>
+</section>
+
+<section id="power" aria-labelledby="powerTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">TENSION</span>
+      <h2 id="powerTitle">落差、博弈与安全感：关系张力的三种来源</h2>
+      <p>优秀的 beta攻alpha受 作品很少只写一次反转，它们让落差持续存在，并让角色在其中生长。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <h3>一、社会评价的错位</h3>
+        <p>公众场合里，alpha 依旧享有身份的光环，beta 则常被视作「不够格」。β攻α受 的看点之一就是角色在公共语境与私下语境之间来回切换：白天他被称作优秀者，夜里他承认自己需要被引领。社会评价与私人关系的张力，使得每一次独处的亲密都像一次小小的越界。写作时可以在职场的会议、学园的宿舍、医院的诊疗室这些场景里埋入错位评价，让读者带着外部压力进入两人的私域。</p>
+        <div><span class="tag">公共形象</span><span class="tag">私下承认</span><span class="tag">越界感</span></div>
+      </article>
+      <article class="card">
+        <h3>二、信息素缺位的谈判</h3>
+        <p>当 alpha 释放压迫性气味，beta 却毫无反应，传统的威慑便失效了。这类场景是 beta攻alpha受 的高频桥段：试探、加码、失效、意识到对方真的闻不到。作者可借势让双方进入口头协商，把「能不能靠近」变成可讨论的问题，而不是生理判决。这种失效不只是笑点，它迫使 alpha 承认自己不能靠本能取得位置，也迫使 beta 解释自己的边界到底在哪里。</p>
+        <div><span class="tag">信息素失效</span><span class="tag">口头协商</span><span class="tag">边界表达</span></div>
+      </article>
+      <article class="card">
+        <h3>三、脆弱时刻的接住</h3>
+        <p>发情期、易感期、旧伤发作、任务失败后的低潮——这些时刻往往被安排给 beta 来接。beta 在 beta攻alpha受 的设定里并非「不会累」，而是选择在场。很多读者偏爱这种段落：没有宏大宣言，只有一条被子、一杯水、一次不询问的陪伴。写好了，比任何对峙都更能确立关系的位置。</p>
+        <div><span class="tag">易感期</span><span class="tag">陪伴</span><span class="tag">非本能的在场</span></div>
+      </article>
+      <article class="card">
+        <h3>四、退回安全区的代价</h3>
+        <p>关系稳定之后，作者通常会安排一次回弹：外部的质疑、家族的压力、旧伙伴的出现，让 alpha 重新想抓回控制权。beta攻alpha受 在此阶段的处理，决定了作品是落在糖里还是落在地上。理想的写法是让 beta 承认自己也会害怕被抛下，于是两人第一次以对等姿态谈条件，把「谁攻谁受」从位置问题变成意愿问题。</p>
+        <div><span class="tag">回弹</span><span class="tag">对等对话</span><span class="tag">意愿优先</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="alt" aria-labelledby="worksTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">SHELF</span>
+      <h2 id="worksTitle">beta攻alpha受 作品书架</h2>
+      <p>按标签筛选，或使用顶部搜索框输入关键词。每张卡片都可点赞、收藏与复制链接。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="作品标签筛选">
+      <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="职场" aria-pressed="false">职场</button>
+      <button class="chip" data-filter="校园" aria-pressed="false">校园</button>
+      <button class="chip" data-filter="医疗" aria-pressed="false">医疗</button>
+      <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+      <button class="chip" data-filter="日常" aria-pressed="false">日常</button>
+    </div>
+    <p class="notice" id="filterNotice" aria-live="polite">共 6 部作品，当前显示全部。</p>
+
+    <div class="works" id="worksGrid">
+
+      <article class="work" data-tags="职场 悬疑" data-title="沉默的测量者">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=800&q=70" alt="玻璃幕墙写字楼内景，对应悬疑职场短篇《沉默的测量者》的beta攻alpha受叙事" loading="lazy" width="800" height="500">
+          <span class="work-badge">职场 · 悬疑</span>
+        </div>
+        <div class="work-body">
+          <h3>沉默的测量者</h3>
+          <p>审计师出身的 beta 搭档被派去核查一位 alpha 高管的季度报告。数据里的三次异常，指向的却是同一个名字。beta 闻不到他的气味，只能依靠细节判断真假。</p>
+          <div class="work-meta"><span>连载中</span><span>·</span><span>全书约 21 万字</span></div>
+          <div class="work-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="like-num">328</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/beta-alpha/silent">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-tags="校园 日常" data-title="图书馆第七排">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="安静的图书馆书架，对应校园日常短篇《图书馆第七排》的beta攻alpha受设定" loading="lazy" width="800" height="500">
+          <span class="work-badge">校园 · 日常</span>
+        </div>
+        <div class="work-body">
+          <h3>图书馆第七排</h3>
+          <p>alpha 学长的信息素在一整层楼都能引起骚动，唯独坐在他对面的 beta 依旧安静翻页。故事从一册被反复借阅的旧书开始，缓慢推进两个人在自习室里的边界协商。</p>
+          <div class="work-meta"><span>已完结</span><span>·</span><span>全书约 9.6 万字</span></div>
+          <div class="work-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="like-num">512</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/beta-alpha/library">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-tags="医疗 职场" data-title="腺体科夜班">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=70" alt="夜间医院走廊，对应医疗题材《腺体科夜班》的beta攻alpha受角色关系" loading="lazy" width="800" height="500">
+          <span class="work-badge">医疗 · 职场</span>
+        </div>
+        <div class="work-body">
+          <h3>腺体科夜班</h3>
+          <p>作为全科少见的 beta 主治，他习惯了值最长的夜班。直到一位因过载入院的外科 alpha 沉默地递上自己的病历，问了一句：你能不看等级给我判断吗。</p>
+          <div class="work-meta"><span>已完结</span><span>·</span><span>全书约 14.3 万字</span></div>
+          <div class="work-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="like-num">274</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/beta-alpha/clinic">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-tags="悬疑 日常" data-title="气味的证词">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=70" alt="雨夜城市街灯，对应悬疑短篇《气味的证词》中beta攻alpha受的探案氛围" loading="lazy" width="800" height="500">
+          <span class="work-badge">悬疑 · 日常</span>
+        </div>
+        <div class="work-body">
+          <h3>气味的证词</h3>
+          <p>一桩依赖信息素嗅觉取证的案件，唯一的在场者却是闻不到任何气味的 beta。他与 alpha 警官的搭档关系，成了整个卷宗里最关键也最难写的一半。</p>
+          <div class="work-meta"><span>连载中</span><span>·</span><span>全书约 17 万字</span></div>
+          <div class="work-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="like-num">189</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/beta-alpha/testimony">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-tags="校园 悬疑" data-title="无味者的通行证">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="校园建筑与台阶，对应校园悬疑《无味者的通行证》的beta攻alpha受叙事场景" loading="lazy" width="800" height="500">
+          <span class="work-badge">校园 · 悬疑</span>
+        </div>
+        <div class="work-body">
+          <h3>无味者的通行证</h3>
+          <p>学院里流传着一项只在夜间开放的考验，凭信息素才能通过。beta 少年用另一种办法走了进去，并在里面遇见了一位拒绝使用本能的前任学生会会长。</p>
+          <div class="work-meta"><span>已完结</span><span>·</span><span>全书约 11.8 万字</span></div>
+          <div class="work-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="like-num">403</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/beta-alpha/pass">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-tags="医疗 日常" data-title="慢半拍的问诊">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=800&q=70" alt="诊室内医生与患者交谈，对应日常医疗作品《慢半拍的问诊》的beta攻alpha受关系" loading="lazy" width="800" height="500">
+          <span class="work-badge">医疗 · 日常</span>
+        </div>
+        <div class="work-body">
+          <h3>慢半拍的问诊</h3>
+          <p>一位总是比所有人慢半拍的 beta 康复师，接手了手术后情绪失控的 alpha 特种救援队员。疗程之外，他们开始学着用最笨的语言描述疼痛。</p>
+          <div class="work-meta"><span>连载中</span><span>·</span><span>全书约 13.5 万字</span></div>
+          <div class="work-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="like-num">356</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/beta-alpha/slow">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="timeline" aria-labelledby="timelineTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">TIMELINE</span>
+      <h2 id="timelineTitle">beta攻alpha受 主题脉络记录</h2>
+      <p>一条从冷门试写到稳定类型的时间线，记录这一关系模式在中文同人圈中的推进过程。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2021-09">2021 · 09</time>
+        <h3>零散试写阶段</h3>
+        <p>最早的 beta攻alpha受 文本规模很小，多为两千字以内的片段，重点是「闻不到」这一设定带来的即时笑点与反差，尚未形成稳定的角色弧线。</p>
+      </li>
+      <li>
+        <time datetime="2022-05">2022 · 05</time>
+        <h3>标签聚合出现</h3>
+        <p>读者开始在合集里专门整理该主题，出现「无味者」「不接信息素」等辅助标签。创作者之间形成共识：alpha受 的反差不能只靠身份，要靠性格里的软化进程。</p>
+      </li>
+      <li>
+        <time datetime="2023-11">2023 · 11</time>
+        <h3>长篇化与类型延展</h3>
+        <p>医疗、悬疑、职场等类型开始与 beta攻alpha受 结合。角色需要在职业语境里同时面对专业判断与关系判断，作品的平均篇幅明显拉长，日常细节的比重上升。</p>
+      </li>
+      <li>
+        <time datetime="2025-03">2025 · 03</time>
+        <h3>共识化写作规范</h3>
+        <p>多个合作站点提出关于同意、边界与信息素失效处理上的写作建议，鼓励以口头协商替代生理强制。beta攻alpha受 逐步被视为一种强调自愿与耐心的关系模型。</p>
+      </li>
+      <li>
+        <time datetime="2026-12">2026 · 12</time>
+        <h3>当下：稳定的小型类型</h3>
+        <p>如今该主题已形成可辨认的写作传统，读者评价逐渐从「设定是否合理」转向「人物是否站得住」。玄临界本期书架收录的六部作品，正代表这一阶段的成熟水准。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="craft" class="alt" aria-labelledby="craftTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">CRAFT</span>
+      <h2 id="craftTitle">给创作者的六条实操建议</h2>
+      <p>如果你打算写一篇 beta攻alpha受，以下要点能显著降低「设定先行、人物失重」的风险。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card"><h3>1. 先立世界观，再立关系</h3><p>明确信息素在社会制度里的位置：是招聘条件、医疗记录，还是纯粹私域感受。制度越具体，alpha 的骄傲与 beta 的处境才越可信。</p></article>
+      <article class="card"><h3>2. 让 alpha 先拥有能力</h3><p>alpha受 不是无能者。把专业能力、判断力、责任感写到扎实，之后的情感松动才具备分量，否则角色会失真为被削弱的功能符号。</p></article>
+      <article class="card"><h3>3. 把失效写成事件</h3><p>「闻不到」要落在具体场景里：电梯里的压迫、谈判桌上的沉默、雨夜中的靠肩。每一次失效都推动一次对话，而不是被反复消费的梗。</p></article>
+      <article class="card"><h3>4. 用节奏替代标记</h3><p>缺少强制节奏后，作品需要靠生活节律撑住张力：值班表、通勤路线、吃饭的时间差。日常秩序本身就能承担推进功能。</p></article>
+      <article class="card"><h3>5. 同意必须被说出口</h3><p>关键节点安排明确的口头确认，不要用「他没拒绝」替代答应。这会让人物更立体，也让 beta攻alpha受 的关系模式具备现代性。</p></article>
+      <article class="card"><h3>6. 结尾回到选择</h3><p>结尾不要让等级重新接管关系。让角色各自解释「为什么留下」，把位置问题翻成意愿问题，故事才算完成一次完整的弧线。</p></article>
+    </div>
+    <div class="prose" style="margin-top:1.8rem;max-width:58em">
+      <p>实际写作中，最常出问题的环节是中间的第三次接触。前两次接触往往靠新鲜感支撑，第三次开始读者要的是「关系真的变了」。此时可以让 beta 主动做一次不完美的事——误判、迟到来、说错话；也可以让 alpha 第一次失去社会评价里的优势，转而向 beta 求助。beta攻alpha受 的成熟度，往往就藏在这种双方都掉下一点体面的段落里。</p>
+      <p>此外，注意视角配比。若从头到尾只写一方的内心，另一方的沉默容易被读成工具性。交替视角虽然增加工作量，却能让读者同时看见两套逻辑：一边是不被理解的骄傲，一边是不被承认的清醒。这种双线并行，比任何台词都更能撑起主题的厚度。</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">读者常见问答</h2>
+      <p>点击问题可展开回答。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">beta攻alpha受 和普通的ABO逆位有什么不同？<span class="ico" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>普通逆位往往强调武力或身份的倒置，而 beta攻alpha受 的差异在于「感官缺席」。beta 没有信息素压制的能力，也没有被抑制的体验，关系必须靠语言与耐心建立，因此心理描写的比重更高。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">这个主题会不会把 alpha 写弱？<span class="ico" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>不会，只要先立住能力与判断。alpha受 的吸引力来自「完整的强者选择让步」，而不是被剥夺。失去能力支撑的角色，只剩设定标签，读者很快就会察觉。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">作品书架里的卡片能做什么？<span class="ico" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>每张卡片支持点赞与收藏切换，数字与状态会即时变化；点击「复制链接」会将该作品地址复制到剪贴板并弹出提示。也可以使用顶部筛选与搜索框缩小范围。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">筛选后没有结果怎么办？<span class="ico" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>清空搜索框并点击「全部」标签即可恢复完整书架。提示区域会实时显示当前匹配的作品数量，方便你判断关键词是否过窄。</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="ctaTitle">
+  <div class="wrap">
+    <div class="banner">
+      <div>
+        <h2 id="ctaTitle">把你的 beta攻alpha受 故事放到玄临界</h2>
+        <p>无论是一千字的片段还是二十万字的长篇，只要人物站得住，我们都愿意把它排上书架。投稿后七个工作日内会收到一份简短的编辑意见。</p>
+      </div>
+      <a class="btn btn-primary" href="#works">先看看在架作品</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>玄临界 · beta攻alpha受</h3>
+        <p>专注 ABO 设定中 beta攻alpha受 关系模式的阅读与创作站点，整理设定解析、关系张力案例与代表性文本，为读者与作者提供可对照的参考。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#intro">设定解读</a></li>
+          <li><a href="#power">关系张力</a></li>
+          <li><a href="#works">作品书架</a></li>
+          <li><a href="#craft">创作要点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>长尾话题</h3>
+        <ul>
+          <li><a href="#power">信息素失效桥段</a></li>
+          <li><a href="#works">alpha受 性格弧线</a></li>
+          <li><a href="#craft">同意与边界写法</a></li>
+          <li><a href="#timeline">主题发展脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#works">作品收录标准</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 玄临界同人事业部 · beta攻alpha受 主题站</span>
+      <span>内容为虚构创作展示，仅作阅读与写作交流</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="copy-msg" id="copyMsg" role="status" aria-live="polite">链接已复制到剪贴板</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.closest('a') && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 110, idx = -1;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var notice = document.getElementById('filterNotice');
+  var input = document.getElementById('q');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var tags = (w.dataset.tags || '');
+      var title = (w.dataset.title || w.querySelector('h3').textContent) + ' ' + w.textContent;
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      w.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var base = '当前显示 ' + shown + ' / ' + works.length + ' 部作品';
+    if(activeTag !== '全部') base += ' · 标签：' + activeTag;
+    if(kw !== '') base += ' · 关键词：' + input.value.trim();
+    if(shown === 0) base += '（没有匹配结果，试试清空搜索或切换「全部」）';
+    notice.textContent = base + '。';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeTag = c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    document.getElementById('works').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  input.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏 / 复制
+  var copyMsg = document.getElementById('copyMsg');
+  var copyTimer = null;
+  function showMsg(text){
+    copyMsg.textContent = text;
+    copyMsg.classList.add('show');
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyMsg.classList.remove('show'); }, 1800);
+  }
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(numEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = (n - 1);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = (n + 1);
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.classList.toggle('saved', !pressed);
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showMsg(pressed ? '已取消收藏' : '已加入收藏书架');
+    });
+  });
+
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showMsg('链接已复制到剪贴板');
+        }, function(){
+          showMsg('复制失败，请手动选择链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showMsg('链接已复制到剪贴板'); }
+        catch(err){ showMsg('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  window.addEventListener('resize', function(){
+    var open = document.querySelector('.faq-item.open');
+    if(open){
+      var a = open.querySelector('.faq-a');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    }
+  });
+})();
+</script>
+</body>
+</html>
